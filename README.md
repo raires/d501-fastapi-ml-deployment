@@ -25,7 +25,11 @@ Income data, evaluate it on data slices, and serve it through a FastAPI REST API
 - [ ] `screenshots/unit_test.png` – passing unit tests.
 - [ ] `screenshots/local_api.png` – GET and POST results from the local API.
 
-## Pending
+## Starter kit and environment
 
-- [ ] Official starter kit not added yet. Source:
-      https://github.com/udacity/Deploying-a-Scalable-ML-Pipeline-with-FastAPI
+- The official starter kit is included in this repository. Its original instructions are preserved
+  in [UPSTREAM_README.md](UPSTREAM_README.md).
+- Official source: https://github.com/udacity/Deploying-a-Scalable-ML-Pipeline-with-FastAPI
+- The starter includes `data/census.csv`, the model/API scaffolding, and the GitHub Actions workflow.
+- The starter recommends working in a command-line environment and using WSL on Windows. Choose
+  either its `environment.yml` or `requirements.txt` setup instructions.
