@@ -1,16 +1,11 @@
-import json
-
 import requests
 
-# TODO: send a GET using the URL http://127.0.0.1:8000
-r = None # Your code here
 
-# TODO: print the status code
-# print()
-# TODO: print the welcome message
-# print()
+API_URL = "http://127.0.0.1:8000"
 
-
+get_response = requests.get(API_URL, timeout=10)
+print(f"GET status: {get_response.status_code}")
+print(f"GET response: {get_response.json()}")
 
 data = {
     "age": 37,
@@ -29,10 +24,10 @@ data = {
     "native-country": "United-States",
 }
 
-# TODO: send a POST using the data above
-r = None # Your code here
-
-# TODO: print the status code
-# print()
-# TODO: print the result
-# print()
+post_response = requests.post(
+    f"{API_URL}/data/",
+    json=data,
+    timeout=10,
+)
+print(f"POST status: {post_response.status_code}")
+print(f"POST response: {post_response.json()}")
